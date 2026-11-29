@@ -1,34 +1,46 @@
+version: "2"
 run:
-  timeout: 5m
   modules-download-mode: mod
-
 linters:
   enable:
-    - goimports
-    - revive
-    - govet
-    - staticcheck
-    - errcheck
-    - paralleltest
-    - nilnil
     - misspell
-
+    - nilnil
+    - paralleltest
+    - revive
+  settings:
+    revive:
+      enable-all-rules: true
+      rules:
+        - name: var-naming
+          disabled: true
+        - name: line-length-limit
+          disabled: true
+        - name: function-length
+          disabled: true
+        - name: add-constant
+          disabled: true
+        # The package name is public API: renaming it would break every importer.
+        - name: package-naming
+          disabled: true
+  exclusions:
+    generated: lax
+    paths:
+      - third_party$
+      - builtin$
+      - examples$
 issues:
-  exclude-use-default: false
   max-issues-per-linter: 0
   max-same-issues: 0
-
-linters-settings:
-  goimports:
-    local-prefixes: github.com/EpicStep/clickhouse-go-rows-utils
-  revive:
-    enable-all-rules: true
-    rules:
-      - name: var-naming
-        disabled: true
-      - name: line-length-limit
-        disabled: true
-      - name: function-length
-        disabled: true
-      - name: add-constant
-        disabled: true
+formatters:
+  enable:
+    - goimports
+  settings:
+    goimports:
+      local-prefixes:
+        - github.com/EpicStep/clickhouse-go-rows-utils
+  exclusions:
+    generated: lax
+    paths:
+      - third_party$
+      - builtin$
+      - examples$
