@@ -96,6 +96,20 @@ func (mr *MockRowsMockRecorder) Err() *gomock.Call {
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Err", reflect.TypeOf((*MockRows)(nil).Err))
 }
 
+// HasData mocks base method.
+func (m *MockRows) HasData() bool {
+	m.ctrl.T.Helper()
+	ret := m.ctrl.Call(m, "HasData")
+	ret0, _ := ret[0].(bool)
+	return ret0
+}
+
+// HasData indicates an expected call of HasData.
+func (mr *MockRowsMockRecorder) HasData() *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "HasData", reflect.TypeOf((*MockRows)(nil).HasData))
+}
+
 // Next mocks base method.
 func (m *MockRows) Next() bool {
 	m.ctrl.T.Helper()
