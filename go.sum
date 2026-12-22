@@ -1,7 +1,7 @@
 github.com/ClickHouse/ch-go v0.76.0 h1:3kawObu3q1/1wLBvTrpEUxLnV4x3qgojagUV2uXdATc=
 github.com/ClickHouse/ch-go v0.76.0/go.mod h1:hGCgLFe0i67qX9oVNPBbMACdbogruy/rSrEMcaAddu8=
-github.com/ClickHouse/clickhouse-go/v2 v2.52.0 h1:9KWqAOLCEchM0NYS+zO65nJglrR8DdwsNEzl0FY+Szw=
-github.com/ClickHouse/clickhouse-go/v2 v2.52.0/go.mod h1:OtxyO7m9lEoPc25aUPCFJ8REeke4iNymUBp8dKuTKjo=
+github.com/ClickHouse/clickhouse-go/v2 v2.53.0 h1:GMbQMoHfoLLfB8tMdIXim1SGneEKOVOTEDl2FThK/EE=
+github.com/ClickHouse/clickhouse-go/v2 v2.53.0/go.mod h1:OtxyO7m9lEoPc25aUPCFJ8REeke4iNymUBp8dKuTKjo=
 github.com/cespare/xxhash/v2 v2.3.0 h1:UL815xU9SqsFlibzuggzjXhog7bL6oX9BbNZnL2UFvs=
 github.com/cespare/xxhash/v2 v2.3.0/go.mod h1:VGX0DQ3Q6kWi7AoAeZDth3/j3BFtOZR5XLFGgcrjCOs=
 github.com/go-faster/city v1.0.1 h1:4WAxSZ3V2Ws4QRDrscLEDcibJY8uf41H6AhXDrNDcGw=
