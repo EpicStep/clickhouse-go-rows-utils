@@ -3,7 +3,7 @@ module github.com/EpicStep/clickhouse-go-rows-utils
 go 1.26.0
 
 require (
-	github.com/ClickHouse/clickhouse-go/v2 v2.52.0
+	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/mock v0.6.0
 )
